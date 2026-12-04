@@ -3,7 +3,7 @@
   "source_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/LNS14000000",
   "series": "LNS14000000",
   "indicator": "US unemployment rate, seasonally adjusted",
-  "fetched_at": "2026-12-03T22:06:08+00:00",
+  "fetched_at": "2026-12-04T11:31:41+00:00",
   "missing_periods": [
     "2025-10"
   ],
