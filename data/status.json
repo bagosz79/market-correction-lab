@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-04T11:31:41+00:00",
+  "built_at": "2026-12-05T04:19:58+00:00",
   "market_data": "not_published",
   "bls_update": "success",
   "notes": [],
-  "bls_last_observation": "2026-10",
-  "bls_observations": 33,
+  "bls_last_observation": "2026-11",
+  "bls_observations": 34,
   "bls_missing_periods": [
     "2025-10"
   ]
